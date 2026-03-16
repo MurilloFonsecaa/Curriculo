@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css.css">
+    <style>
+        img {
+            border-radius: 50px;
+        }
+        .caixa {
+            max-width: 400px;       
+            margin: 20px auto;      
+            padding: 20px;         
+            background: #f1f1f1;    
+            border: 2px solid #ccc; 
+            border-radius: 10px;    
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+            font-size: 18px;        
+            color: #333;            
+            text-align: center;     
+        } 
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="apresentação.html">Início</a>
+            <a href="sobre mim.html">Sobre</a>
+            <a href="projetos.html">Portfólio</a>
+            <a href="novidade.html">Novidades</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+    <section>
+        <h3>Redes Sociasis para Contato</h3>
+    </section>
+    <div class="contact">
+  <div class="item">
+    <img src="img/Instagram Logo PNG.jpeg" alt="Instagram">
+    <span><a href="https://www.instagram.com/crfmumu/">Instagram</a></span>
+  </div>
+  <div class="item">
+    <img src="img/Dominando GitHub_ Tu guía completa para….jpeg" alt="GitHub">
+    <span><a href="https://github.com/MurilloFonsecaa">github</a></span>
+  </div>
+  <div class="item">
+    <img src="img/Download Linkedin logo png, Linkedin logo transparent png, Linkedin icon transparent free png.jpeg" alt="LinkedIn">
+    <span>
+      <a href="https://www.linkedin.com/in/murillo-fonseca-115814374/" target="_blank">
+        LinkedIn
+      </a>
+    </span>
+  </div>
+</div>
+
+<section>
+  <h3>Entre em Contato</h3>
+<div class="caixa">
+  <form action="https://formsubmit.co/murillofonseca01@gmail.com" method="POST">
+    <label>Nome:</label><br>
+    <input type="text" name="nome" required><br><br>
+  
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+  
+    <label>Mensagem:</label><br>
+    <textarea name="mensagem" rows="5" required></textarea><br><br>
+  
+    <button type="submit">Enviar</button>
+</div>
+</form>
+</section>
+<footer></footer>
+</body>
+</html>
